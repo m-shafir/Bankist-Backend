@@ -1,0 +1,188 @@
+{
+  "accounts": [
+    {
+      "id": 3,
+      "username": "admin",
+      "email": "mshafirk@gmail.com",
+      "password": "Shafir@admin9016",
+      "role": "admin"
+    },
+    {
+      "id": 4,
+      "username": "abhijith",
+      "email": "abhijithkm@gmail.com",
+      "password": "Abhi@2025",
+      "role": "customer",
+      "transactions": [
+        {
+          "id": 1,
+          "amount": 15000,
+          "type": "deposit",
+          "timestamp": "2025-08-14T08:58:31.186Z"
+        },
+        {
+          "id": 1755166196604,
+          "amount": 500,
+          "type": "withdrawal",
+          "timestamp": "2025-08-14T10:09:56.604Z"
+        },
+        {
+          "id": 1759326304170,
+          "amount": 10000,
+          "type": "deposit",
+          "timestamp": "2025-10-01T13:45:04.170Z"
+        },
+        {
+          "id": 1759326421231,
+          "amount": 1000,
+          "type": "withdrawal",
+          "timestamp": "2025-10-01T13:47:01.231Z"
+        },
+        {
+          "id": 1759326521800,
+          "amount": 1000,
+          "type": "deposit",
+          "timestamp": "2025-10-01T13:48:41.800Z"
+        },
+        {
+          "id": 1762327763585,
+          "amount": 2000,
+          "type": "deposit",
+          "timestamp": "2025-11-05T07:29:23.585Z"
+        },
+        {
+          "id": 1762327813950,
+          "amount": 5000,
+          "type": "withdrawal",
+          "timestamp": "2025-11-05T07:30:13.950Z"
+        },
+        {
+          "id": 1762328737973,
+          "amount": 10000,
+          "type": "deposit",
+          "timestamp": "2025-11-05T07:45:37.973Z"
+        },
+        {
+          "id": 1762329085560,
+          "amount": 5000,
+          "type": "withdrawal",
+          "timestamp": "2025-11-05T07:51:25.560Z"
+        }
+      ],
+      "balance": 26500,
+      "loans": [
+        {
+          "amount": 10000,
+          "email": "abhijithkm@gmail.com",
+          "status": "pending",
+          "timestamp": "2025-11-05T07:51:51.893Z"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "username": "Graceson",
+      "email": "graceson@gmail.com",
+      "password": "Graceson@2025",
+      "role": "customer",
+      "transactions": [
+        {
+          "id": 1,
+          "amount": 15000,
+          "type": "deposit",
+          "timestamp": "2025-08-14T09:00:16.459Z"
+        },
+        {
+          "id": 1759326421231,
+          "amount": 1000,
+          "type": "deposit",
+          "timestamp": "2025-10-01T13:47:01.231Z"
+        },
+        {
+          "id": 1759326521800,
+          "amount": 1000,
+          "type": "withdrawal",
+          "timestamp": "2025-10-01T13:48:41.800Z"
+        }
+      ],
+      "balance": 15000,
+      "loans": []
+    },
+    {
+      "id": 7,
+      "username": "kevin",
+      "email": "kevin@gmail.com",
+      "password": "Kevin@2025",
+      "role": "customer",
+      "transactions": [
+        {
+          "id": 1,
+          "amount": 15000,
+          "type": "deposit",
+          "timestamp": "2025-08-14T11:09:26.778Z"
+        },
+        {
+          "id": 1755170012832,
+          "amount": 500,
+          "type": "deposit",
+          "timestamp": "2025-08-14T11:13:32.832Z"
+        },
+        {
+          "id": 1755170084047,
+          "amount": 500,
+          "type": "withdrawal",
+          "timestamp": "2025-08-14T11:14:44.047Z"
+        },
+        {
+          "id": 1755170222922,
+          "amount": 15000,
+          "type": "deposit",
+          "timestamp": "2025-08-14T11:17:02.922Z"
+        }
+      ],
+      "balance": 30000,
+      "loans": []
+    },
+    {
+      "id": 8,
+      "username": "Shafir",
+      "email": "shafir@gmail.com",
+      "password": "Shafir@2025",
+      "role": "customer",
+      "transactions": [
+        {
+          "id": 1,
+          "amount": 15000,
+          "type": "deposit",
+          "timestamp": "2025-11-05T07:24:04.674Z"
+        },
+        {
+          "id": 1762327763585,
+          "amount": 2000,
+          "type": "withdrawal",
+          "timestamp": "2025-11-05T07:29:23.585Z"
+        },
+        {
+          "id": 1762327813950,
+          "amount": 5000,
+          "type": "deposit",
+          "timestamp": "2025-11-05T07:30:13.950Z"
+        },
+        {
+          "id": 1762328970645,
+          "amount": 19500,
+          "type": "deposit",
+          "timestamp": "2025-11-05T07:49:30.645Z"
+        },
+        {
+          "id": 1762329085560,
+          "amount": 5000,
+          "type": "deposit",
+          "timestamp": "2025-11-05T07:51:25.560Z"
+        }
+      ],
+      "balance": 42500,
+      "loans": []
+    }
+  ]
+}
